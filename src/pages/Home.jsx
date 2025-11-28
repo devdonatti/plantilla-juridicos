@@ -18,6 +18,19 @@ export default function Home() {
       <Testimonios />
       <CTAContacto />
       <FooterLegal />
+      {/* --- BOTÓN FLOTANTE WHATSAPP (sin mensaje) --- */}
+      <a
+        href="https://wa.me/5491122334455"
+        target="_blank"
+        rel="noopener noreferrer"
+        className="fixed bottom-6 right-6 z-50"
+      >
+        <img
+          src="/wp.jpg"
+          alt="WhatsApp"
+          className="w-14 h-14 rounded-full shadow-xl hover:scale-110 transition-all"
+        />
+      </a>
     </>
   );
 }
